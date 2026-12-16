@@ -1,0 +1,5 @@
+{
+ "variant_repo": "audnai/penclaw-GLM-5.3-abliterated",
+ "base_repo": "zai-org/GLM-5.3",
+ "kind": "model"
+}
